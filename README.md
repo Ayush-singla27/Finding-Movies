@@ -14,6 +14,13 @@ pip install scikit-learn
 3) Download all the above mentioned dependencies<br/>
 4) Run "streamlit run main.py" on the terminal and you are good to go!<br/><br/>
 
+Environment variables
+---------------------
+This project uses The Movie Database (TMDB) to fetch posters. Create a file named `.env` in the project root or set the environment variable `TMDB_API_KEY` with your API key.
+
+There is a sample file `.env.example` included. Do not commit your real API key to Git.
+
+
 Choose any movie and hit that recommend button and your page would look like this! 
 
 ![1](https://user-images.githubusercontent.com/77923967/170862535-c851878a-1139-4b5f-a411-492e178a99b0.jpg)
